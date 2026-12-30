@@ -188,13 +188,6 @@ The database is created automatically when the application starts.
 
 
 
-\##  Developer
-
-
-
-\*\*GitHub:\*\* \[cse240840131057-design](https://github.com/cse240840131057-design)
-
-
 
 \##  License
 
